@@ -1,0 +1,109 @@
+body {
+  color: #542177;
+  text-align: justify;
+  font-family:  'Comic Sans MS', cursive;
+}
+
+a:not(.next){
+  text-decoration-style: dotted;
+  text-decoration-color: #98E8DE;
+  text-decoration-thickness: 3px;
+  color: #542177;
+}
+
+.quote, .quote a{
+  font-style: italic;
+  text-align: center;
+  text-decoration-style: double;
+  text-decoration-thickness: 1px;
+  text-decoration-color: #C99FE5;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.section_even {
+  width: 95%;
+  margin-bottom: 50px;
+}
+
+.section_even .diagram {
+  width: 35%;
+  padding: 14px 16px;
+  background-color: #C99FE5;
+  float: left;
+}
+
+.section_odd {
+  width: 95%;
+  margin-bottom: 50px;
+}
+
+.section_odd .diagram {
+  width: 35%;
+  padding: 14px 16px;
+  background-color: #C99FE5;
+  float: right;
+}
+
+.diagram img {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.section_odd .text {
+  width: 60%;
+  float: left;
+  text-align: justify;
+}
+
+.section_even .text {
+  width: 60%;
+  float: right;
+  text-align: justify;
+}
+
+h2 {
+  text-align: center;
+}
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #98E8DE;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: #542177;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #69DDD0;
+}
+
+ul li .active{
+  background-color: #C99FE5;
+}
+
+.content .next{
+  display: block;
+  color: white;
+  background-color: #F07592;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
